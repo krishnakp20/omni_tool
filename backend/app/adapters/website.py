@@ -65,3 +65,4 @@ class WebsiteFormAdapter(BaseIntegrationAdapter):
         return True  # Allow if no signature required
 
 
+

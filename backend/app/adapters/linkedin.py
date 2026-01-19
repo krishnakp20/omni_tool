@@ -73,3 +73,4 @@ class LinkedInAdapter(BaseIntegrationAdapter):
         return True
 
 
+

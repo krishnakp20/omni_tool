@@ -74,3 +74,4 @@ class BaseIntegrationAdapter(ABC):
         return self.__class__.__name__.replace("Adapter", "").lower()
 
 
+

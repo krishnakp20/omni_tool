@@ -24,3 +24,4 @@ class Integration(Base):
     field_mappings = relationship("FieldMapping", back_populates="integration")
 
 
+

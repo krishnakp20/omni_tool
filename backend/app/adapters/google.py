@@ -68,3 +68,4 @@ class GoogleAdapter(BaseIntegrationAdapter):
         return True
 
 
+

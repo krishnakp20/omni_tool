@@ -50,3 +50,4 @@ class AdapterFactory:
         cls._adapters[platform_name.lower()] = adapter_class
 
 
+

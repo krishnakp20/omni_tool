@@ -54,3 +54,4 @@ class WhatsAppAdapter(BaseIntegrationAdapter):
         return True
 
 
+

@@ -130,3 +130,4 @@ class FacebookAdapter(BaseIntegrationAdapter):
         return hmac.compare_digest(signature, expected_signature)
 
 
+

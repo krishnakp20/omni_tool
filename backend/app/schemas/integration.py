@@ -30,3 +30,4 @@ class IntegrationResponse(BaseModel):
         from_attributes = True
 
 
+
