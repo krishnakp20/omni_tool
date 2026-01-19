@@ -247,7 +247,7 @@ export const Integrations: React.FC = () => {
               ) : (
                 <div className="grid grid-cols-2 gap-4">
                   {platforms
-                    .filter((platform) => {
+                    .filter(() => {
                       // Optionally filter out already connected platforms
                       // Or show all platforms (user can connect multiple accounts)
                       return true

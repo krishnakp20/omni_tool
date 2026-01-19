@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { fieldMappingsAPI, integrationsAPI } from '@/services/api'
+import { fieldMappingsAPI } from '@/services/api'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card'
 import { Button } from '@/components/ui/Button'
 import { FieldMapper } from '@/components/FieldMapper'

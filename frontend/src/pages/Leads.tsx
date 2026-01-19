@@ -76,7 +76,7 @@ export const Leads: React.FC = () => {
     a.click()
   }
 
-  const platforms = Array.from(new Set(leads.map((l) => l.platform).filter(Boolean)))
+  const platforms = Array.from(new Set(leads.map((l) => l.platform).filter((p): p is string => Boolean(p))))
 
   if (loading) {
     return <div className="p-6">Loading...</div>
@@ -114,7 +114,7 @@ export const Leads: React.FC = () => {
           <option value="">All Platforms</option>
           {platforms.map((platform) => (
             <option key={platform} value={platform}>
-              {platform?.charAt(0).toUpperCase() + platform?.slice(1)}
+              {platform.charAt(0).toUpperCase() + platform.slice(1)}
             </option>
           ))}
         </select>

@@ -142,26 +142,20 @@ curl -X POST http://localhost:8000/auth/login \
 
 ## Production Deployment
 
-### Backend
+For detailed deployment instructions, see [DEPLOYMENT.md](DEPLOYMENT.md).
 
-1. Use a production ASGI server (e.g., Gunicorn with Uvicorn workers)
-2. Set up proper environment variables
-3. Use a production database
-4. Enable HTTPS
-5. Set up proper CORS origins
-6. Configure rate limiting
-7. Set up monitoring and logging
+**Quick Summary:**
+- **Frontend**: Deploy to Vercel (recommended) - see [DEPLOYMENT.md](DEPLOYMENT.md#frontend-deployment-vercel)
+- **Backend**: Deploy to Railway or Render - see [DEPLOYMENT.md](DEPLOYMENT.md#backend-deployment-railway)
+- **Database**: Use managed MySQL service (PlanetScale, Railway, or AWS RDS)
 
-### Frontend
+### Quick Deploy to Vercel (Frontend)
 
-1. Build for production:
-```bash
-npm run build
-```
+1. Install Vercel CLI: `npm i -g vercel`
+2. Deploy: `cd frontend && vercel`
+3. Set environment variable: `VITE_API_URL=https://your-backend-url.com/api`
 
-2. Serve with a web server (Nginx, Apache, etc.)
-3. Configure API URL for production
-4. Enable HTTPS
+For full deployment guide with backend setup, see [DEPLOYMENT.md](DEPLOYMENT.md).
 
 ## Docker (Optional)
 

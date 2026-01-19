@@ -1,8 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import { Button } from './ui/Button'
-import { Input } from './ui/Input'
 import { Card, CardContent, CardHeader, CardTitle } from './ui/Card'
-import { ArrowRight, AlertCircle } from 'lucide-react'
+import { AlertCircle } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 interface ExternalField {
@@ -69,10 +68,15 @@ export const FieldMapper: React.FC<FieldMapperProps> = ({
   }, [externalFields, mapping])
 
   const handleMappingChange = (externalField: string, globalField: string) => {
-    setMapping((prev) => ({
-      ...prev,
-      [externalField]: globalField || undefined,
-    }))
+    setMapping((prev) => {
+      const newMapping = { ...prev }
+      if (globalField) {
+        newMapping[externalField] = globalField
+      } else {
+        delete newMapping[externalField]
+      }
+      return newMapping
+    })
   }
 
   const applySuggestion = (externalField: string) => {
